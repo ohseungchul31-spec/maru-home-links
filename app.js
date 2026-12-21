@@ -145,6 +145,9 @@
         (it.tag || '').toLowerCase().indexOf(q) !== -1 ||
         (it.note || '').toLowerCase().indexOf(q) !== -1;
     });
+    if (exactNo) {
+      filtered = items.filter(function (it) { return it.no === exactNo; });
+    }
     return { list: filtered, exactNo: exactNo };
   }
 
