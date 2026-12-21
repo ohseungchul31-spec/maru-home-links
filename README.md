@@ -23,7 +23,7 @@ GitHub Pages로 배포되는 번호식 링크 페이지입니다.
 - `url`은 `link.coupang.com` 또는 `*.coupang.com`의 https 주소만 표시됩니다(그 외는 무시).
 - 번호(`no`)는 한 번 정하면 바꾸지 않습니다. 게시물의 번호와 링크 페이지의 번호가 같아야 합니다.
 - 첫 줄 안내 문구, 앱 열기 안내 문구, 업데이트 날짜는 `items.json`의 `disclosure`, `appGuide`, `updated` 값을 그대로 읽어 표시합니다.
-- 커밋 후 `main` 브랜치에 푸시하면 1~2분 안에 GitHub Pages에 반영됩니다.
+- 커밋 후 `main` 브랜치에 푸시하고 같은 내용을 `gh-pages` 브랜치에도 머지·푸시하면 1~2분 안에 GitHub Pages에 반영됩니다. (이 저장소의 Pages 배포 원본은 `gh-pages` 브랜치 `/` 입니다.)
 
 ## 파일
 
