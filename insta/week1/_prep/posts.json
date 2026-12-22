@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "account": {
+    "igUserId": "17841480854231688",
+    "username": "maru.home_78",
+    "graphBase": "https://graph.facebook.com/v27.0"
+  },
+  "publicBase": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/",
+  "source": "documents/인스타-첫주-3편-샘플패키지-2026-12-22.md",
+  "approved": {
+    "date": "2026-12-22",
+    "by": "대표님",
+    "quote": "그래"
+  },
+  "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "posts": {
+    "wed": {
+      "id": "wed",
+      "label": "수 ① 실사 상품 캐러셀 — 온열 찜질기",
+      "title": "온열 찜질기, 사기 전에 꼭 확인할 3가지",
+      "scheduledDate": "2026-12-23",
+      "scheduledTime": "19:30",
+      "tz": "Asia/Seoul",
+      "type": "판매",
+      "disclosureLine": true,
+      "isAiGenerated": false,
+      "images": [
+        {
+          "rel": "wed/wed_pad_01.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/wed/wed_pad_01.jpg",
+          "bytes": 522082,
+          "sha256": "5738825f99801ec6cc3b791b7fb6f004aacac9f8098a0a5b9efd36d81d7c87de"
+        },
+        {
+          "rel": "wed/wed_pad_02.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/wed/wed_pad_02.jpg",
+          "bytes": 500883,
+          "sha256": "f5734da51ada753d8a5fb94cd75cd46fb423864ac68fd758a429c12ae5aa7577"
+        },
+        {
+          "rel": "wed/wed_pad_03.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/wed/wed_pad_03.jpg",
+          "bytes": 288685,
+          "sha256": "c8629030a4cd7a18e5936a59c13ca4a68c020c3ffe4398b252bb9e657281960d"
+        },
+        {
+          "rel": "wed/wed_pad_04.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/wed/wed_pad_04.jpg",
+          "bytes": 295951,
+          "sha256": "97017b007c4b05a24d782590ae97f501b682e66450ff494a3f70a5d8f9d09231"
+        },
+        {
+          "rel": "wed/wed_pad_05.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/wed/wed_pad_05.jpg",
+          "bytes": 277087,
+          "sha256": "078423bc8d8dd7b775713991ff1e05b897e7207c800816a4a9bdfda2dd67cfba"
+        }
+      ],
+      "caption": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n온열 찜질기, 사진만 보고 사면 나중에 아쉬울 수 있어요.\n\n사기 전에 볼 건 세 가지예요. 온도와 타이머, 크기와 소재, 그리고 가격.\n\n1. 온도·타이머 — 조절기에 42·48·60·70℃ 네 단계, 30분·1시간·3시간·8시간 타이머가 있어요. 과열방지 기능, 소비전력 90W.\n2. 크기·관리 — 레귤러 60×35cm, 라지 85×40cm(+22,380원). 커버는 분리 세탁이 되고, 콘센트에 꽂아 쓰는 유선형이에요.\n3. 가격·구성 — 2026-12-22 오전 확인 기준, 129,000원에서 69% 내려 38,900원. 로켓오늘·무료배송·무료반품이고 상품평은 4,729개, 한 달간 8,000명 이상 구매했어요.\n\n아쉬운 점은 전원선이 있어야 켜진다는 거예요. 소파 옆 콘센트 자리를 먼저 확인해 보세요.\n참고로 다른 판매자도 5곳 있어요. 최저 34,270원(새 상품·반품 조건)도 있으니 비교해 보세요.\n\n링크는 프로필 1번 링크에서 번호 16을 검색하거나, 첫 댓글 3줄에서 열 수 있어요. 쿠팡 앱으로 열면 다시 로그인 없이 결제돼요.\n\n#온열찜질기 #한일의료기 #겨울살림 #생활꿀템 #찜질기 #겨울준비 #살림템",
+      "firstComment": "온열 찜질기 링크예요.\nhttps://link.coupang.com/a/jxEjke47s4\n쿠팡 앱으로 열면 다시 로그인 없이 결제돼요. 앱이 안 열리면 오른쪽 위 ⋯ → 브라우저에서 열기"
+    },
+    "fri": {
+      "id": "fri",
+      "label": "금 ② AI 라이프스타일",
+      "title": "겨울 밤 거실, 습도 40%만 맞춰도 달라지는 것",
+      "scheduledDate": "2026-12-25",
+      "scheduledTime": "19:30",
+      "tz": "Asia/Seoul",
+      "type": "일상",
+      "disclosureLine": false,
+      "isAiGenerated": true,
+      "images": [
+        {
+          "rel": "fri/fri_ai_lifestyle_01.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/fri/fri_ai_lifestyle_01.jpg",
+          "bytes": 445582,
+          "sha256": "db32753d3ed76c8380795f2547921fb1bef8418251d103522fc68097dcb375d3"
+        },
+        {
+          "rel": "fri/fri_ai_lifestyle_02.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/fri/fri_ai_lifestyle_02.jpg",
+          "bytes": 314118,
+          "sha256": "0ca166ff45b644c29bb46014dcde6853a1edd68550ee8c6314918bb76fd6010e"
+        },
+        {
+          "rel": "fri/fri_ai_lifestyle_03.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/fri/fri_ai_lifestyle_03.jpg",
+          "bytes": 207952,
+          "sha256": "7d93e8c6ac87154ba1fafcbc6aab6121f0f975da7d91c0af4aa5f9ff979b1a46"
+        },
+        {
+          "rel": "fri/fri_ai_lifestyle_04.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/fri/fri_ai_lifestyle_04.jpg",
+          "bytes": 390160,
+          "sha256": "5e7e47759b2f37fc2f663c963339c2c13bbd935656702524b55986ebfe48540e"
+        }
+      ],
+      "caption": "겨울 밤 거실, 습도 40%만 맞춰도 달라지는 것\n\n이 이미지는 AI로 생성한 연출 컷이에요. 실제 제품 사진과는 달라요.\n\n겨울 실내 습도는 보통 40~50%를 권해요.\n너무 건조하면 코·목이 마르고 피부가 당겨요.\n반대로 50%를 넘기면 결로와 곰팡이, 집먼지진드기가 좋아져요.\n\n오늘 밤 3분 루틴\n1. 5분 환기 먼저 — 창문 양쪽을 열어 밤 공기로 실내 공기를 바꿔요.\n2. 가습은 잠들기 30분 전 — 습도계를 보며 40~50%까지만 올려요.\n3. 50%를 넘으면 잠깐 끄기 — 이불과 베개가 눅눅해지지 않게요.\n\n저장해 두고 오늘 밤 그대로 해 보세요.\n\n#겨울살림 #실내습도 #가습기 #환기 #겨울밤 #생활꿀템 #살림팁 #AI연출컷",
+      "firstComment": "이 이미지는 AI로 만든 연출 컷이에요.\n오늘 밤 습도계 숫자, 몇 %인가요?\n기억나게 저장해 두세요."
+    },
+    "mon": {
+      "id": "mon",
+      "label": "월 ③ B안 잡지형 카드뉴스 — 창문 결로",
+      "title": "창문에 물이 맺히는 밤, 그냥 닦으면 안 되는 이유",
+      "scheduledDate": "2026-12-28",
+      "scheduledTime": "19:30",
+      "tz": "Asia/Seoul",
+      "type": "일상",
+      "disclosureLine": false,
+      "isAiGenerated": true,
+      "images": [
+        {
+          "rel": "mon/mon_cardnews_01.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/mon/mon_cardnews_01.jpg",
+          "bytes": 615066,
+          "sha256": "e125bb88a111ce4503bb9f3fdf661c42867044b235b3d76836b40f77851e6115"
+        },
+        {
+          "rel": "mon/mon_cardnews_02.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/mon/mon_cardnews_02.jpg",
+          "bytes": 202926,
+          "sha256": "637ea2253f294bb7e36fb955c67f2ce0842bde4eaa7bc1e6b028a6ab22fc6885"
+        },
+        {
+          "rel": "mon/mon_cardnews_03.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/mon/mon_cardnews_03.jpg",
+          "bytes": 234543,
+          "sha256": "098479d99119e31ead4d25f02b7a8a78cba533f7c633651d15f6b59baa021ee2"
+        },
+        {
+          "rel": "mon/mon_cardnews_04.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/mon/mon_cardnews_04.jpg",
+          "bytes": 201246,
+          "sha256": "59ae17ea80180b1927fe5ce199aeab3906c21a993820bebcd9d1c7f4663db1da"
+        },
+        {
+          "rel": "mon/mon_cardnews_05.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/mon/mon_cardnews_05.jpg",
+          "bytes": 203959,
+          "sha256": "79b17c069e9c418cb2d4ab010ea06359d1fcfb942bb4000f2bb8c0b0d4ede538"
+        },
+        {
+          "rel": "mon/mon_cardnews_06.jpg",
+          "url": "https://ohseungchul31-spec.github.io/maru-home-links/insta/week1/mon/mon_cardnews_06.jpg",
+          "bytes": 225274,
+          "sha256": "0b17607d4cd2ed87e41985f0ce7f403f2efcb1e59685a5747672461a1d2807ff"
+        }
+      ],
+      "caption": "창문에 물이 맺히는 밤, 그냥 닦으면 안 되는 이유\n\n표지 이미지는 AI로 생성한 연출 컷이에요. 실제 사진과는 달라요.\n\n닦아도 다음 날 또 맺히는 결로 물.\n젖은 걸레로 한 번 쓱 닦는 건 물을 창문에 다시 발라 주는 셈이에요.\n\n물이 맺히는 건 실내 공기와 찬 유리의 온도차 때문이에요. 그래서 순서가 중요해요.\n\n1. 닦은 뒤엔 마른 천으로 물기까지 닦고, 바로 환기\n2. 하루 2~3번, 5분 이상 창문 양쪽을 열어 맞통풍\n3. 습도는 40~50%, 커튼은 창문에 바짝 붙이지 않기\n\n저장해 두고 결로가 심한 날 바로 꺼내 보세요.\n\n#겨울살림 #창문결로 #결로예방 #환기 #실내습도 #생활꿀템 #살림팁 #겨울나기",
+      "firstComment": "닦은 뒤 마른 천으로 물기까지 닦는 게 포인트예요.\n우리 집은 창문 결로가 어느 쪽이 제일 심한가요?\n저장해 두고 환기할 때 같이 보세요."
+    }
+  }
+}
